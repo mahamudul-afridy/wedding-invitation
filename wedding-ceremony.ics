@@ -1,0 +1,12 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//wedding.afridy.online//EN
+BEGIN:VEVENT
+UID:wedding-ceremony@wedding.afridy.online
+DTSTAMP:20270101T000000Z
+DTSTART:20270127T073000Z
+SUMMARY:Wedding Ceremony: Eng. Mahamudul Islam Afridy & Eng. Fatema Kader
+LOCATION:Ambika Memorial Hall\, Jhiltuli\, Faridpur\, Bangladesh.
+URL:https://www.google.com/maps/search/?api=1&query=Ambika%20Memorial%20Hall%2C%20Jhiltuli%2C%20Faridpur%2C%20Bangladesh
+END:VEVENT
+END:VCALENDAR

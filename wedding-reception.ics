@@ -1,0 +1,12 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//wedding.afridy.online//EN
+BEGIN:VEVENT
+UID:wedding-reception@wedding.afridy.online
+DTSTAMP:20270101T000000Z
+DTSTART:20270129T060000Z
+SUMMARY:Wedding Reception: Eng. Mahamudul Islam Afridy & Eng. Fatema Kader
+LOCATION:Kolom Hawlader Bari\, Kajlakathi\, Darial\, Bakegonj\, Barishal
+URL:https://maps.app.goo.gl/CCdcVk9BxDx99o546
+END:VEVENT
+END:VCALENDAR
